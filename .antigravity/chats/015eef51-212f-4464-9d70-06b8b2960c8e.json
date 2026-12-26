@@ -3,6 +3,31 @@
   "name": "سلام عليكم، اسمي عبودي 😍",
   "createdAt": "2026-12-26T20:09:30.488Z",
   "filename": "015eef51-212f-4464-9d70-06b8b2960c8e.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "6e4ac968-b7fd-4a8a-940a-fd92b6813d41",
+      "role": "user",
+      "content": "هلو",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-26T20:12:09.893Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "dad53a72-2691-44d2-99e3-54859026abd5",
+      "role": "agent",
+      "content": "error: Eligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbu2eidhjI2sNv_w1qRbAWoubjJ6V4gv2UG8xeVG9W_EJiNXmvqipsejjsHqV5vkHokF1ARy6AagGhTBJVNPwfrBN2yIEEJNaATwGxGoQhyQPq8Op_0neQhan3PHywrqQXwa6cDg&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser\nEligibility check failed: Your current account is not eligible for Antigravity. Verify your account to continue.\n\nAlternatively, try signing in with another personal Google account.\n\nPlease verify your account in your browser to continue:\nhttps://accounts.google.com/v3/signin/continue?plt=AKgnsbu2eidhjI2sNv_w1qRbAWoubjJ6V4gv2UG8xeVG9W_EJiNXmvqipsejjsHqV5vkHokF1ARy6AagGhTBJVNPwfrBN2yIEEJNaATwGxGoQhyQPq8Op_0neQhan3PHywrqQXwa6cDg&continue=https://developers.google.com/gemini-code-assist/auth/auth_success_gemini&sarp=1&scc=1&flowName=GlifWebSignIn&authuser",
+      "status": "error",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "6e4ac968-b7fd-4a8a-940a-fd92b6813d41",
+      "created_at": "2026-12-26T20:12:11.742Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    }
+  ]
 }
